@@ -1,127 +1,119 @@
 {
-  "fetchedAt": "2026-12-01 00:47",
+  "fetchedAt": "2026-12-08 01:03",
   "houseIv": "0-1attack&2-4defense&2-4hp",
-  "tokenCount": 103,
-  "query": "0-1attack&2-4defense&2-4hp&+tinkatink,+rookidee,+meltan,+munchlax,zygarde,+swablu,+vulpix,virizion,mimikyu,+flabebe,moltres,+piplup,cramorant,+totodile,+corsola,+wooper,giratina,+frillish,guzzlord,+deino,sableye,+nickit,+fuecoco,+dewpider,lapras,+dunsparce,+duskull,stunfisk,+mankey,+cubone,+grookey,umbreon,+slakoth,dondozo,+spearow,+azurill,+voltorb,regidrago,carbink,+mantyke,registeel,deoxys,+pineco,+inkay,cresselia,+grubbin,+sentret,+hippopotas,+meditite,+horsea,+vullaby,morpeko,+fletchling,+squirtle,+cleffa,+hoppip,+grimer,+dratini,+spheal,+yamask,+pikipek,+lileep,turtonator,+onix,pachirisu,+seel,+goldeen,+mareep,+bunnelby,+mudkip,+popplio,+tadbulb,+wimpod,+togepi,+honedge,+feebas,+tympole,+teddiursa,oranguru,+magikarp,miltank,+spoink,+pumpkaboo,+oshawott,+bagon,bombirdier,+spritzee,+tarountula,articuno,+skorupi,+lechonk,+tentacool,zapdos,+dwebble,+jangmo-o,orthworm,+swinub,kyurem,+poliwag,+charmander,+pawniard,raikou,sylveon",
+  "tokenCount": 102,
+  "query": "0-1attack&2-4defense&2-4hp&+tinkatink,+meltan,+rookidee,mimikyu,+cleffa,zygarde,+flabebe,cramorant,virizion,+totodile,+grimer,+vulpix,+swablu,giratina,+piplup,+corsola,+tympole,guzzlord,moltres,+wooper,+munchlax,+deino,stunfisk,+slakoth,+dunsparce,+fuecoco,+cubone,+frillish,+mareep,+grookey,+froakie,sableye,+mareanie,+buneary,+duskull,lapras,umbreon,+spheal,+azurill,+spearow,+cyndaquil,+mankey,+dewpider,+grubbin,deoxys,+voltorb,+machop,+inkay,dondozo,cresselia,+fletchling,+lileep,+sentret,regidrago,registeel,+nickit,+hippopotas,+mantyke,+meditite,+horsea,+pineco,pyukumuku,+squirtle,+dratini,+hoppip,+vullaby,+bunnelby,+gligar,turtonator,morpeko,+mudkip,oranguru,+yamask,+pikipek,+koffing,+onix,+popplio,+seel,+honedge,+goldeen,+spritzee,pachirisu,+bagon,+teddiursa,+lechonk,+tadbulb,+feebas,+sandygast,flamigo,+spoink,articuno,+oshawott,+togepi,bombirdier,+rolycoly,+wimpod,+dwebble,+poliwag,+magikarp,+swinub,+jangmo-o,+staryu",
   "tokens": [
     "+tinkatink",
-    "+rookidee",
     "+meltan",
-    "+munchlax",
-    "zygarde",
-    "+swablu",
-    "+vulpix",
-    "virizion",
+    "+rookidee",
     "mimikyu",
+    "+cleffa",
+    "zygarde",
     "+flabebe",
-    "moltres",
-    "+piplup",
     "cramorant",
+    "virizion",
     "+totodile",
-    "+corsola",
-    "+wooper",
+    "+grimer",
+    "+vulpix",
+    "+swablu",
     "giratina",
-    "+frillish",
+    "+piplup",
+    "+corsola",
+    "+tympole",
     "guzzlord",
+    "moltres",
+    "+wooper",
+    "+munchlax",
     "+deino",
-    "sableye",
-    "+nickit",
-    "+fuecoco",
-    "+dewpider",
-    "lapras",
-    "+dunsparce",
-    "+duskull",
     "stunfisk",
-    "+mankey",
-    "+cubone",
-    "+grookey",
-    "umbreon",
     "+slakoth",
-    "dondozo",
-    "+spearow",
+    "+dunsparce",
+    "+fuecoco",
+    "+cubone",
+    "+frillish",
+    "+mareep",
+    "+grookey",
+    "+froakie",
+    "sableye",
+    "+mareanie",
+    "+buneary",
+    "+duskull",
+    "lapras",
+    "umbreon",
+    "+spheal",
     "+azurill",
-    "+voltorb",
-    "regidrago",
-    "carbink",
-    "+mantyke",
-    "registeel",
-    "deoxys",
-    "+pineco",
-    "+inkay",
-    "cresselia",
+    "+spearow",
+    "+cyndaquil",
+    "+mankey",
+    "+dewpider",
     "+grubbin",
+    "deoxys",
+    "+voltorb",
+    "+machop",
+    "+inkay",
+    "dondozo",
+    "cresselia",
+    "+fletchling",
+    "+lileep",
     "+sentret",
+    "regidrago",
+    "registeel",
+    "+nickit",
     "+hippopotas",
+    "+mantyke",
     "+meditite",
     "+horsea",
-    "+vullaby",
-    "morpeko",
-    "+fletchling",
+    "+pineco",
+    "pyukumuku",
     "+squirtle",
-    "+cleffa",
-    "+hoppip",
-    "+grimer",
     "+dratini",
-    "+spheal",
+    "+hoppip",
+    "+vullaby",
+    "+bunnelby",
+    "+gligar",
+    "turtonator",
+    "morpeko",
+    "+mudkip",
+    "oranguru",
     "+yamask",
     "+pikipek",
-    "+lileep",
-    "turtonator",
+    "+koffing",
     "+onix",
-    "pachirisu",
-    "+seel",
-    "+goldeen",
-    "+mareep",
-    "+bunnelby",
-    "+mudkip",
     "+popplio",
-    "+tadbulb",
-    "+wimpod",
-    "+togepi",
+    "+seel",
     "+honedge",
-    "+feebas",
-    "+tympole",
-    "+teddiursa",
-    "oranguru",
-    "+magikarp",
-    "miltank",
-    "+spoink",
-    "+pumpkaboo",
-    "+oshawott",
-    "+bagon",
-    "bombirdier",
+    "+goldeen",
     "+spritzee",
-    "+tarountula",
-    "articuno",
-    "+skorupi",
+    "pachirisu",
+    "+bagon",
+    "+teddiursa",
     "+lechonk",
-    "+tentacool",
-    "zapdos",
+    "+tadbulb",
+    "+feebas",
+    "+sandygast",
+    "flamigo",
+    "+spoink",
+    "articuno",
+    "+oshawott",
+    "+togepi",
+    "bombirdier",
+    "+rolycoly",
+    "+wimpod",
     "+dwebble",
-    "+jangmo-o",
-    "orthworm",
-    "+swinub",
-    "kyurem",
     "+poliwag",
-    "+charmander",
-    "+pawniard",
-    "raikou",
-    "sylveon"
+    "+magikarp",
+    "+swinub",
+    "+jangmo-o",
+    "+staryu"
   ],
   "mapping": [
     {
       "speciesId": "tinkaton",
       "speciesName": "Tinkaton",
-      "score": 94.2,
+      "score": 94.9,
       "league": "ul",
       "token": "+tinkatink"
-    },
-    {
-      "speciesId": "corviknight",
-      "speciesName": "Corviknight",
-      "score": 93.9,
-      "league": "ul",
-      "token": "+rookidee"
     },
     {
       "speciesId": "melmetal",
@@ -131,39 +123,53 @@
       "token": "+meltan"
     },
     {
-      "speciesId": "snorlax_shadow",
-      "speciesName": "Snorlax (Shadow)",
-      "score": 93.4,
-      "league": "ul",
-      "token": "+munchlax"
-    },
-    {
-      "speciesId": "corviknight_shadow",
-      "speciesName": "Corviknight (Shadow)",
-      "score": 93.2,
+      "speciesId": "corviknight",
+      "speciesName": "Corviknight",
+      "score": 93.7,
       "league": "ul",
       "token": "+rookidee"
     },
     {
+      "speciesId": "mimikyu",
+      "speciesName": "Mimikyu (Busted)",
+      "score": 93.5,
+      "league": "gl",
+      "token": "mimikyu"
+    },
+    {
+      "speciesId": "clefable",
+      "speciesName": "Clefable",
+      "score": 93.4,
+      "league": "ul",
+      "token": "+cleffa"
+    },
+    {
       "speciesId": "zygarde_complete",
       "speciesName": "Zygarde (Complete Forme)",
-      "score": 92.9,
+      "score": 93.2,
       "league": "ul",
       "token": "zygarde"
     },
     {
-      "speciesId": "altaria",
-      "speciesName": "Altaria",
-      "score": 92.8,
-      "league": "gl",
-      "token": "+swablu"
+      "speciesId": "corviknight_shadow",
+      "speciesName": "Corviknight (Shadow)",
+      "score": 93,
+      "league": "ul",
+      "token": "+rookidee"
     },
     {
-      "speciesId": "ninetales_shadow",
-      "speciesName": "Ninetales (Shadow)",
-      "score": 92.6,
+      "speciesId": "florges",
+      "speciesName": "Florges",
+      "score": 92.7,
+      "league": "ul",
+      "token": "+flabebe"
+    },
+    {
+      "speciesId": "cramorant",
+      "speciesName": "Cramorant",
+      "score": 92.3,
       "league": "gl",
-      "token": "+vulpix"
+      "token": "cramorant"
     },
     {
       "speciesId": "virizion",
@@ -173,25 +179,46 @@
       "token": "virizion"
     },
     {
-      "speciesId": "mimikyu",
-      "speciesName": "Mimikyu (Busted)",
+      "speciesId": "feraligatr_shadow",
+      "speciesName": "Feraligatr (Shadow)",
+      "score": 92.2,
+      "league": "ul",
+      "token": "+totodile"
+    },
+    {
+      "speciesId": "muk_alolan",
+      "speciesName": "Muk (Alolan)",
+      "score": 92.2,
+      "league": "ul",
+      "token": "+grimer"
+    },
+    {
+      "speciesId": "ninetales_shadow",
+      "speciesName": "Ninetales (Shadow)",
+      "score": 92.2,
+      "league": "gl",
+      "token": "+vulpix"
+    },
+    {
+      "speciesId": "feraligatr",
+      "speciesName": "Feraligatr",
       "score": 92.1,
       "league": "ul",
-      "token": "mimikyu"
+      "token": "+totodile"
     },
     {
-      "speciesId": "florges",
-      "speciesName": "Florges",
+      "speciesId": "altaria",
+      "speciesName": "Altaria",
       "score": 92,
-      "league": "ul",
-      "token": "+flabebe"
+      "league": "gl",
+      "token": "+swablu"
     },
     {
-      "speciesId": "moltres_galarian",
-      "speciesName": "Moltres (Galarian)",
+      "speciesId": "giratina_altered",
+      "speciesName": "Giratina (Altered)",
       "score": 91.9,
       "league": "ul",
-      "token": "moltres"
+      "token": "giratina"
     },
     {
       "speciesId": "empoleon",
@@ -201,67 +228,102 @@
       "token": "+piplup"
     },
     {
-      "speciesId": "empoleon_shadow",
-      "speciesName": "Empoleon (Shadow)",
-      "score": 91.7,
-      "league": "ul",
-      "token": "+piplup"
-    },
-    {
-      "speciesId": "cramorant",
-      "speciesName": "Cramorant",
-      "score": 91.6,
-      "league": "gl",
-      "token": "cramorant"
-    },
-    {
-      "speciesId": "snorlax",
-      "speciesName": "Snorlax",
-      "score": 91.5,
-      "league": "ul",
-      "token": "+munchlax"
-    },
-    {
-      "speciesId": "altaria_shadow",
-      "speciesName": "Altaria (Shadow)",
-      "score": 91.4,
-      "league": "gl",
-      "token": "+swablu"
-    },
-    {
-      "speciesId": "feraligatr_shadow",
-      "speciesName": "Feraligatr (Shadow)",
-      "score": 91.4,
-      "league": "ul",
-      "token": "+totodile"
-    },
-    {
       "speciesId": "corsola_galarian",
       "speciesName": "Corsola (Galarian)",
-      "score": 91.3,
+      "score": 91.7,
       "league": "gl",
       "token": "+corsola"
     },
     {
-      "speciesId": "feraligatr",
-      "speciesName": "Feraligatr",
-      "score": 91.3,
+      "speciesId": "seismitoad",
+      "speciesName": "Seismitoad",
+      "score": 91.7,
       "league": "ul",
-      "token": "+totodile"
+      "token": "+tympole"
     },
     {
-      "speciesId": "quagsire_shadow",
-      "speciesName": "Quagsire (Shadow)",
-      "score": 91.3,
+      "speciesId": "empoleon_shadow",
+      "speciesName": "Empoleon (Shadow)",
+      "score": 91.6,
+      "league": "ul",
+      "token": "+piplup"
+    },
+    {
+      "speciesId": "guzzlord",
+      "speciesName": "Guzzlord",
+      "score": 91.6,
+      "league": "ul",
+      "token": "guzzlord"
+    },
+    {
+      "speciesId": "moltres_galarian",
+      "speciesName": "Moltres (Galarian)",
+      "score": 91.6,
+      "league": "ul",
+      "token": "moltres"
+    },
+    {
+      "speciesId": "quagsire",
+      "speciesName": "Quagsire",
+      "score": 91.6,
       "league": "gl",
       "token": "+wooper"
     },
     {
-      "speciesId": "giratina_altered",
-      "speciesName": "Giratina (Altered)",
-      "score": 91.2,
+      "speciesId": "quagsire_shadow",
+      "speciesName": "Quagsire (Shadow)",
+      "score": 91.6,
+      "league": "gl",
+      "token": "+wooper"
+    },
+    {
+      "speciesId": "snorlax_shadow",
+      "speciesName": "Snorlax (Shadow)",
+      "score": 91.6,
       "league": "ul",
-      "token": "giratina"
+      "token": "+munchlax"
+    },
+    {
+      "speciesId": "hydreigon_shadow",
+      "speciesName": "Hydreigon (Shadow)",
+      "score": 91.5,
+      "league": "gl",
+      "token": "+deino"
+    },
+    {
+      "speciesId": "stunfisk_galarian",
+      "speciesName": "Stunfisk (Galarian)",
+      "score": 91.5,
+      "league": "gl",
+      "token": "stunfisk"
+    },
+    {
+      "speciesId": "vigoroth",
+      "speciesName": "Vigoroth",
+      "score": 91.5,
+      "league": "gl",
+      "token": "+slakoth"
+    },
+    {
+      "speciesId": "dunsparce",
+      "speciesName": "Dunsparce",
+      "score": 91.4,
+      "league": "gl",
+      "token": "+dunsparce"
+    },
+    {
+      "speciesId": "skeledirge",
+      "speciesName": "Skeledirge",
+      "score": 91.4,
+      "league": "ul",
+      "token": "+fuecoco"
+    },
+    {
+      "speciesId": "marowak",
+      "speciesName": "Marowak",
+      "score": 91.3,
+      "league": "gl",
+      "token": "+cubone"
     },
     {
       "speciesId": "jellicent",
@@ -271,67 +333,109 @@
       "token": "+frillish"
     },
     {
-      "speciesId": "quagsire",
-      "speciesName": "Quagsire",
+      "speciesId": "snorlax",
+      "speciesName": "Snorlax",
+      "score": 91.2,
+      "league": "ul",
+      "token": "+munchlax"
+    },
+    {
+      "speciesId": "vigoroth_shadow",
+      "speciesName": "Vigoroth (Shadow)",
       "score": 91.2,
       "league": "gl",
-      "token": "+wooper"
+      "token": "+slakoth"
     },
     {
-      "speciesId": "guzzlord",
-      "speciesName": "Guzzlord",
-      "score": 91,
+      "speciesId": "ampharos",
+      "speciesName": "Ampharos",
+      "score": 91.1,
       "league": "ul",
-      "token": "guzzlord"
+      "token": "+mareep"
     },
     {
-      "speciesId": "ninetales",
-      "speciesName": "Ninetales",
-      "score": 90.9,
-      "league": "gl",
-      "token": "+vulpix"
-    },
-    {
-      "speciesId": "hydreigon_shadow",
-      "speciesName": "Hydreigon (Shadow)",
-      "score": 90.7,
-      "league": "gl",
-      "token": "+deino"
+      "speciesId": "ampharos_shadow",
+      "speciesName": "Ampharos (Shadow)",
+      "score": 91.1,
+      "league": "ul",
+      "token": "+mareep"
     },
     {
       "speciesId": "clodsire",
       "speciesName": "Clodsire",
-      "score": 90.6,
+      "score": 91.1,
       "league": "gl",
       "token": "+wooper"
     },
     {
+      "speciesId": "marowak_shadow",
+      "speciesName": "Marowak (Shadow)",
+      "score": 91,
+      "league": "gl",
+      "token": "+cubone"
+    },
+    {
+      "speciesId": "rillaboom",
+      "speciesName": "Rillaboom",
+      "score": 90.9,
+      "league": "ul",
+      "token": "+grookey"
+    },
+    {
+      "speciesId": "greninja_shadow",
+      "speciesName": "Greninja (Shadow)",
+      "score": 90.8,
+      "league": "ul",
+      "token": "+froakie"
+    },
+    {
+      "speciesId": "altaria_shadow",
+      "speciesName": "Altaria (Shadow)",
+      "score": 90.7,
+      "league": "gl",
+      "token": "+swablu"
+    },
+    {
       "speciesId": "sableye_shadow",
       "speciesName": "Sableye (Shadow)",
-      "score": 90.6,
+      "score": 90.7,
       "league": "gl",
       "token": "sableye"
     },
     {
-      "speciesId": "thievul",
-      "speciesName": "Thievul",
+      "speciesId": "stunfisk",
+      "speciesName": "Stunfisk",
+      "score": 90.7,
+      "league": "gl",
+      "token": "stunfisk"
+    },
+    {
+      "speciesId": "ninetales_alolan",
+      "speciesName": "Ninetales (Alolan)",
+      "score": 90.6,
+      "league": "ul",
+      "token": "+vulpix"
+    },
+    {
+      "speciesId": "toxapex",
+      "speciesName": "Toxapex",
       "score": 90.6,
       "league": "gl",
-      "token": "+nickit"
+      "token": "+mareanie"
     },
     {
-      "speciesId": "skeledirge",
-      "speciesName": "Skeledirge",
+      "speciesId": "lopunny",
+      "speciesName": "Lopunny",
       "score": 90.5,
-      "league": "ul",
-      "token": "+fuecoco"
+      "league": "gl",
+      "token": "+buneary"
     },
     {
-      "speciesId": "araquanid",
-      "speciesName": "Araquanid",
+      "speciesId": "dusknoir",
+      "speciesName": "Dusknoir",
       "score": 90.4,
-      "league": "gl",
-      "token": "+dewpider"
+      "league": "ul",
+      "token": "+duskull"
     },
     {
       "speciesId": "lapras",
@@ -341,18 +445,32 @@
       "token": "lapras"
     },
     {
-      "speciesId": "dunsparce",
-      "speciesName": "Dunsparce",
-      "score": 90.3,
+      "speciesId": "umbreon",
+      "speciesName": "Umbreon",
+      "score": 90.4,
       "league": "gl",
-      "token": "+dunsparce"
+      "token": "umbreon"
     },
     {
-      "speciesId": "dusknoir",
-      "speciesName": "Dusknoir",
-      "score": 90.3,
+      "speciesId": "walrein_shadow",
+      "speciesName": "Walrein (Shadow)",
+      "score": 90.4,
       "league": "ul",
-      "token": "+duskull"
+      "token": "+spheal"
+    },
+    {
+      "speciesId": "azumarill",
+      "speciesName": "Azumarill",
+      "score": 90.3,
+      "league": "gl",
+      "token": "+azurill"
+    },
+    {
+      "speciesId": "fearow",
+      "speciesName": "Fearow",
+      "score": 90.3,
+      "league": "gl",
+      "token": "+spearow"
     },
     {
       "speciesId": "lapras_shadow",
@@ -362,25 +480,53 @@
       "token": "lapras"
     },
     {
-      "speciesId": "ninetales_alolan",
-      "speciesName": "Ninetales (Alolan)",
+      "speciesId": "ninetales",
+      "speciesName": "Ninetales",
       "score": 90.3,
-      "league": "ul",
+      "league": "gl",
       "token": "+vulpix"
     },
     {
-      "speciesId": "stunfisk",
-      "speciesName": "Stunfisk",
+      "speciesId": "typhlosion",
+      "speciesName": "Typhlosion",
       "score": 90.3,
-      "league": "gl",
-      "token": "stunfisk"
+      "league": "ul",
+      "token": "+cyndaquil"
     },
     {
-      "speciesId": "annihilape",
-      "speciesName": "Annihilape",
+      "speciesId": "walrein",
+      "speciesName": "Walrein",
+      "score": 90.3,
+      "league": "ul",
+      "token": "+spheal"
+    },
+    {
+      "speciesId": "annihilape_shadow",
+      "speciesName": "Annihilape (Shadow)",
       "score": 90.2,
       "league": "gl",
       "token": "+mankey"
+    },
+    {
+      "speciesId": "araquanid",
+      "speciesName": "Araquanid",
+      "score": 90.2,
+      "league": "gl",
+      "token": "+dewpider"
+    },
+    {
+      "speciesId": "charjabug",
+      "speciesName": "Charjabug",
+      "score": 90.2,
+      "league": "gl",
+      "token": "+grubbin"
+    },
+    {
+      "speciesId": "deoxys_defense",
+      "speciesName": "Deoxys (Defense)",
+      "score": 90.2,
+      "league": "gl",
+      "token": "deoxys"
     },
     {
       "speciesId": "dusknoir_shadow",
@@ -390,32 +536,39 @@
       "token": "+duskull"
     },
     {
-      "speciesId": "marowak",
-      "speciesName": "Marowak",
+      "speciesId": "electrode_hisuian",
+      "speciesName": "Electrode (Hisuian)",
       "score": 90.2,
       "league": "gl",
-      "token": "+cubone"
+      "token": "+voltorb"
     },
     {
-      "speciesId": "rillaboom",
-      "speciesName": "Rillaboom",
+      "speciesId": "machamp_shadow",
+      "speciesName": "Machamp (Shadow)",
+      "score": 90.2,
+      "league": "gl",
+      "token": "+machop"
+    },
+    {
+      "speciesId": "malamar_shadow",
+      "speciesName": "Malamar (Shadow)",
+      "score": 90.2,
+      "league": "gl",
+      "token": "+inkay"
+    },
+    {
+      "speciesId": "ninetales_alolan_shadow",
+      "speciesName": "Ninetales (Alolan) (Shadow)",
       "score": 90.2,
       "league": "ul",
-      "token": "+grookey"
+      "token": "+vulpix"
     },
     {
-      "speciesId": "umbreon",
-      "speciesName": "Umbreon",
+      "speciesId": "sableye",
+      "speciesName": "Sableye",
       "score": 90.2,
       "league": "gl",
-      "token": "umbreon"
-    },
-    {
-      "speciesId": "vigoroth",
-      "speciesName": "Vigoroth",
-      "score": 90.2,
-      "league": "gl",
-      "token": "+slakoth"
+      "token": "sableye"
     },
     {
       "speciesId": "dondozo",
@@ -425,67 +578,67 @@
       "token": "dondozo"
     },
     {
-      "speciesId": "fearow",
-      "speciesName": "Fearow",
-      "score": 90.1,
-      "league": "gl",
-      "token": "+spearow"
-    },
-    {
-      "speciesId": "azumarill",
-      "speciesName": "Azumarill",
+      "speciesId": "charjabug_shadow",
+      "speciesName": "Charjabug (Shadow)",
       "score": 90,
       "league": "gl",
-      "token": "+azurill"
+      "token": "+grubbin"
     },
     {
-      "speciesId": "electrode_hisuian",
-      "speciesName": "Electrode (Hisuian)",
-      "score": 90,
-      "league": "gl",
-      "token": "+voltorb"
-    },
-    {
-      "speciesId": "giratina_altered_shadow",
-      "speciesName": "Giratina (Altered) (Shadow)",
+      "speciesId": "cresselia",
+      "speciesName": "Cresselia",
       "score": 90,
       "league": "ul",
-      "token": "giratina"
+      "token": "cresselia"
+    },
+    {
+      "speciesId": "muk_alolan_shadow",
+      "speciesName": "Muk (Alolan) (Shadow)",
+      "score": 90,
+      "league": "ul",
+      "token": "+grimer"
+    },
+    {
+      "speciesId": "talonflame",
+      "speciesName": "Talonflame",
+      "score": 90,
+      "league": "ul",
+      "token": "+fletchling"
+    },
+    {
+      "speciesId": "typhlosion_shadow",
+      "speciesName": "Typhlosion (Shadow)",
+      "score": 90,
+      "league": "ul",
+      "token": "+cyndaquil"
+    },
+    {
+      "speciesId": "cradily",
+      "speciesName": "Cradily",
+      "score": 89.9,
+      "league": "gl",
+      "token": "+lileep"
+    },
+    {
+      "speciesId": "furret",
+      "speciesName": "Furret",
+      "score": 89.9,
+      "league": "gl",
+      "token": "+sentret"
+    },
+    {
+      "speciesId": "malamar",
+      "speciesName": "Malamar",
+      "score": 89.9,
+      "league": "gl",
+      "token": "+inkay"
     },
     {
       "speciesId": "regidrago",
       "speciesName": "Regidrago",
-      "score": 90,
+      "score": 89.9,
       "league": "ul",
       "token": "regidrago"
-    },
-    {
-      "speciesId": "annihilape_shadow",
-      "speciesName": "Annihilape (Shadow)",
-      "score": 89.9,
-      "league": "gl",
-      "token": "+mankey"
-    },
-    {
-      "speciesId": "carbink",
-      "speciesName": "Carbink",
-      "score": 89.9,
-      "league": "gl",
-      "token": "carbink"
-    },
-    {
-      "speciesId": "mantine",
-      "speciesName": "Mantine",
-      "score": 89.9,
-      "league": "gl",
-      "token": "+mantyke"
-    },
-    {
-      "speciesId": "ninetales_alolan_shadow",
-      "speciesName": "Ninetales (Alolan) (Shadow)",
-      "score": 89.9,
-      "league": "ul",
-      "token": "+vulpix"
     },
     {
       "speciesId": "registeel",
@@ -495,221 +648,235 @@
       "token": "registeel"
     },
     {
-      "speciesId": "vigoroth_shadow",
-      "speciesName": "Vigoroth (Shadow)",
+      "speciesId": "thievul",
+      "speciesName": "Thievul",
       "score": 89.9,
       "league": "gl",
-      "token": "+slakoth"
+      "token": "+nickit"
     },
     {
-      "speciesId": "deoxys_defense",
-      "speciesName": "Deoxys (Defense)",
+      "speciesId": "annihilape",
+      "speciesName": "Annihilape",
       "score": 89.8,
       "league": "gl",
-      "token": "deoxys"
-    },
-    {
-      "speciesId": "forretress",
-      "speciesName": "Forretress",
-      "score": 89.8,
-      "league": "ul",
-      "token": "+pineco"
-    },
-    {
-      "speciesId": "malamar",
-      "speciesName": "Malamar",
-      "score": 89.8,
-      "league": "gl",
-      "token": "+inkay"
-    },
-    {
-      "speciesId": "malamar_shadow",
-      "speciesName": "Malamar (Shadow)",
-      "score": 89.8,
-      "league": "gl",
-      "token": "+inkay"
-    },
-    {
-      "speciesId": "sableye",
-      "speciesName": "Sableye",
-      "score": 89.8,
-      "league": "gl",
-      "token": "sableye"
+      "token": "+mankey"
     },
     {
       "speciesId": "araquanid_shadow",
       "speciesName": "Araquanid (Shadow)",
-      "score": 89.7,
+      "score": 89.8,
       "league": "gl",
       "token": "+dewpider"
     },
     {
-      "speciesId": "cresselia",
-      "speciesName": "Cresselia",
-      "score": 89.7,
+      "speciesId": "giratina_altered_shadow",
+      "speciesName": "Giratina (Altered) (Shadow)",
+      "score": 89.8,
       "league": "ul",
-      "token": "cresselia"
+      "token": "giratina"
     },
     {
-      "speciesId": "charjabug",
-      "speciesName": "Charjabug",
-      "score": 89.6,
-      "league": "gl",
-      "token": "+grubbin"
-    },
-    {
-      "speciesId": "furret",
-      "speciesName": "Furret",
-      "score": 89.4,
-      "league": "gl",
-      "token": "+sentret"
+      "speciesId": "greninja",
+      "speciesName": "Greninja",
+      "score": 89.8,
+      "league": "ul",
+      "token": "+froakie"
     },
     {
       "speciesId": "hippowdon",
       "speciesName": "Hippowdon",
-      "score": 89.4,
+      "score": 89.7,
       "league": "gl",
       "token": "+hippopotas"
+    },
+    {
+      "speciesId": "hydreigon",
+      "speciesName": "Hydreigon",
+      "score": 89.7,
+      "league": "gl",
+      "token": "+deino"
+    },
+    {
+      "speciesId": "mantine",
+      "speciesName": "Mantine",
+      "score": 89.7,
+      "league": "gl",
+      "token": "+mantyke"
     },
     {
       "speciesId": "medicham",
       "speciesName": "Medicham",
-      "score": 89.4,
+      "score": 89.7,
       "league": "gl",
       "token": "+meditite"
     },
     {
-      "speciesId": "charjabug_shadow",
-      "speciesName": "Charjabug (Shadow)",
-      "score": 89.3,
-      "league": "gl",
-      "token": "+grubbin"
-    },
-    {
-      "speciesId": "kingdra",
-      "speciesName": "Kingdra",
-      "score": 89.3,
-      "league": "gl",
-      "token": "+horsea"
-    },
-    {
-      "speciesId": "forretress_shadow",
-      "speciesName": "Forretress (Shadow)",
-      "score": 89.2,
-      "league": "gl",
-      "token": "+pineco"
-    },
-    {
-      "speciesId": "mandibuzz",
-      "speciesName": "Mandibuzz",
-      "score": 89.2,
-      "league": "gl",
-      "token": "+vullaby"
-    },
-    {
-      "speciesId": "morpeko_full_belly",
-      "speciesName": "Morpeko (Full Belly)",
-      "score": 89.2,
-      "league": "gl",
-      "token": "morpeko"
-    },
-    {
-      "speciesId": "talonflame",
-      "speciesName": "Talonflame",
-      "score": 89.2,
-      "league": "ul",
-      "token": "+fletchling"
-    },
-    {
-      "speciesId": "blastoise",
-      "speciesName": "Blastoise",
-      "score": 89.1,
-      "league": "gl",
-      "token": "+squirtle"
-    },
-    {
-      "speciesId": "clefable",
-      "speciesName": "Clefable",
-      "score": 89.1,
-      "league": "ul",
-      "token": "+cleffa"
-    },
-    {
-      "speciesId": "jumpluff",
-      "speciesName": "Jumpluff",
-      "score": 89.1,
-      "league": "gl",
-      "token": "+hoppip"
-    },
-    {
-      "speciesId": "kingdra_shadow",
-      "speciesName": "Kingdra (Shadow)",
-      "score": 89.1,
-      "league": "gl",
-      "token": "+horsea"
-    },
-    {
-      "speciesId": "muk_alolan",
-      "speciesName": "Muk (Alolan)",
-      "score": 89.1,
-      "league": "ul",
-      "token": "+grimer"
-    },
-    {
-      "speciesId": "dragonair_shadow",
-      "speciesName": "Dragonair (Shadow)",
-      "score": 89,
-      "league": "gl",
-      "token": "+dratini"
-    },
-    {
-      "speciesId": "hippowdon_shadow",
-      "speciesName": "Hippowdon (Shadow)",
-      "score": 89,
-      "league": "gl",
-      "token": "+hippopotas"
-    },
-    {
-      "speciesId": "walrein_shadow",
-      "speciesName": "Walrein (Shadow)",
-      "score": 89,
-      "league": "ul",
-      "token": "+spheal"
-    },
-    {
-      "speciesId": "runerigus",
-      "speciesName": "Runerigus",
-      "score": 88.9,
-      "league": "ul",
-      "token": "+yamask"
-    },
-    {
-      "speciesId": "toucannon",
-      "speciesName": "Toucannon",
-      "score": 88.9,
-      "league": "ul",
-      "token": "+pikipek"
-    },
-    {
-      "speciesId": "walrein",
-      "speciesName": "Walrein",
-      "score": 88.9,
-      "league": "ul",
-      "token": "+spheal"
-    },
-    {
-      "speciesId": "cradily",
-      "speciesName": "Cradily",
-      "score": 88.8,
+      "speciesId": "cradily_shadow",
+      "speciesName": "Cradily (Shadow)",
+      "score": 89.6,
       "league": "gl",
       "token": "+lileep"
     },
     {
+      "speciesId": "kingdra",
+      "speciesName": "Kingdra",
+      "score": 89.6,
+      "league": "gl",
+      "token": "+horsea"
+    },
+    {
+      "speciesId": "forretress",
+      "speciesName": "Forretress",
+      "score": 89.5,
+      "league": "ul",
+      "token": "+pineco"
+    },
+    {
+      "speciesId": "kingdra_shadow",
+      "speciesName": "Kingdra (Shadow)",
+      "score": 89.5,
+      "league": "gl",
+      "token": "+horsea"
+    },
+    {
+      "speciesId": "pyukumuku",
+      "speciesName": "Pyukumuku",
+      "score": 89.5,
+      "league": "gl",
+      "token": "pyukumuku"
+    },
+    {
+      "speciesId": "hippowdon_shadow",
+      "speciesName": "Hippowdon (Shadow)",
+      "score": 89.4,
+      "league": "gl",
+      "token": "+hippopotas"
+    },
+    {
+      "speciesId": "blastoise",
+      "speciesName": "Blastoise",
+      "score": 89.3,
+      "league": "gl",
+      "token": "+squirtle"
+    },
+    {
+      "speciesId": "dragonair_shadow",
+      "speciesName": "Dragonair (Shadow)",
+      "score": 89.3,
+      "league": "gl",
+      "token": "+dratini"
+    },
+    {
+      "speciesId": "jumpluff",
+      "speciesName": "Jumpluff",
+      "score": 89.3,
+      "league": "gl",
+      "token": "+hoppip"
+    },
+    {
+      "speciesId": "mandibuzz",
+      "speciesName": "Mandibuzz",
+      "score": 89.3,
+      "league": "gl",
+      "token": "+vullaby"
+    },
+    {
+      "speciesId": "diggersby",
+      "speciesName": "Diggersby",
+      "score": 89.2,
+      "league": "gl",
+      "token": "+bunnelby"
+    },
+    {
+      "speciesId": "gligar",
+      "speciesName": "Gligar",
+      "score": 89.2,
+      "league": "gl",
+      "token": "+gligar"
+    },
+    {
+      "speciesId": "dusclops_shadow",
+      "speciesName": "Dusclops (Shadow)",
+      "score": 89.1,
+      "league": "gl",
+      "token": "+duskull"
+    },
+    {
+      "speciesId": "forretress_shadow",
+      "speciesName": "Forretress (Shadow)",
+      "score": 89.1,
+      "league": "gl",
+      "token": "+pineco"
+    },
+    {
       "speciesId": "turtonator",
       "speciesName": "Turtonator",
-      "score": 88.8,
+      "score": 89.1,
       "league": "gl",
       "token": "turtonator"
+    },
+    {
+      "speciesId": "morpeko_full_belly",
+      "speciesName": "Morpeko (Full Belly)",
+      "score": 89,
+      "league": "gl",
+      "token": "morpeko"
+    },
+    {
+      "speciesId": "swampert",
+      "speciesName": "Swampert",
+      "score": 89,
+      "league": "gl",
+      "token": "+mudkip"
+    },
+    {
+      "speciesId": "talonflame_shadow",
+      "speciesName": "Talonflame (Shadow)",
+      "score": 88.9,
+      "league": "ul",
+      "token": "+fletchling"
+    },
+    {
+      "speciesId": "oranguru",
+      "speciesName": "Oranguru",
+      "score": 88.8,
+      "league": "ul",
+      "token": "oranguru"
+    },
+    {
+      "speciesId": "runerigus",
+      "speciesName": "Runerigus",
+      "score": 88.8,
+      "league": "ul",
+      "token": "+yamask"
+    },
+    {
+      "speciesId": "swampert_shadow",
+      "speciesName": "Swampert (Shadow)",
+      "score": 88.8,
+      "league": "gl",
+      "token": "+mudkip"
+    },
+    {
+      "speciesId": "toucannon",
+      "speciesName": "Toucannon",
+      "score": 88.8,
+      "league": "ul",
+      "token": "+pikipek"
+    },
+    {
+      "speciesId": "weezing_galarian",
+      "speciesName": "Weezing (Galarian)",
+      "score": 88.8,
+      "league": "ul",
+      "token": "+koffing"
+    },
+    {
+      "speciesId": "machamp",
+      "speciesName": "Machamp",
+      "score": 88.7,
+      "league": "gl",
+      "token": "+machop"
     },
     {
       "speciesId": "steelix",
@@ -726,20 +893,6 @@
       "token": "cresselia"
     },
     {
-      "speciesId": "dusclops_shadow",
-      "speciesName": "Dusclops (Shadow)",
-      "score": 88.6,
-      "league": "gl",
-      "token": "+duskull"
-    },
-    {
-      "speciesId": "pachirisu",
-      "speciesName": "Pachirisu",
-      "score": 88.6,
-      "league": "gl",
-      "token": "pachirisu"
-    },
-    {
       "speciesId": "steelix_shadow",
       "speciesName": "Steelix (Shadow)",
       "score": 88.6,
@@ -747,137 +900,109 @@
       "token": "+onix"
     },
     {
-      "speciesId": "dewgong",
-      "speciesName": "Dewgong",
-      "score": 88.5,
-      "league": "gl",
-      "token": "+seel"
-    },
-    {
-      "speciesId": "hydreigon",
-      "speciesName": "Hydreigon",
-      "score": 88.5,
-      "league": "gl",
-      "token": "+deino"
-    },
-    {
-      "speciesId": "seaking",
-      "speciesName": "Seaking",
-      "score": 88.5,
-      "league": "ul",
-      "token": "+goldeen"
-    },
-    {
-      "speciesId": "toucannon_shadow",
-      "speciesName": "Toucannon (Shadow)",
-      "score": 88.5,
-      "league": "ul",
-      "token": "+pikipek"
-    },
-    {
-      "speciesId": "ampharos",
-      "speciesName": "Ampharos",
-      "score": 88.4,
-      "league": "ul",
-      "token": "+mareep"
-    },
-    {
-      "speciesId": "diggersby",
-      "speciesName": "Diggersby",
-      "score": 88.4,
-      "league": "gl",
-      "token": "+bunnelby"
-    },
-    {
-      "speciesId": "swampert",
-      "speciesName": "Swampert",
-      "score": 88.4,
-      "league": "gl",
-      "token": "+mudkip"
-    },
-    {
-      "speciesId": "talonflame_shadow",
-      "speciesName": "Talonflame (Shadow)",
-      "score": 88.4,
-      "league": "ul",
-      "token": "+fletchling"
-    },
-    {
-      "speciesId": "ampharos_shadow",
-      "speciesName": "Ampharos (Shadow)",
-      "score": 88.3,
-      "league": "ul",
-      "token": "+mareep"
-    },
-    {
-      "speciesId": "cradily_shadow",
-      "speciesName": "Cradily (Shadow)",
-      "score": 88.3,
-      "league": "ul",
-      "token": "+lileep"
-    },
-    {
-      "speciesId": "primarina",
-      "speciesName": "Primarina",
-      "score": 88.3,
-      "league": "ul",
-      "token": "+popplio"
-    },
-    {
-      "speciesId": "swampert_shadow",
-      "speciesName": "Swampert (Shadow)",
-      "score": 88.3,
-      "league": "gl",
-      "token": "+mudkip"
-    },
-    {
-      "speciesId": "bellibolt",
-      "speciesName": "Bellibolt",
-      "score": 88.2,
-      "league": "ul",
-      "token": "+tadbulb"
-    },
-    {
-      "speciesId": "golisopod_shadow",
-      "speciesName": "Golisopod (Shadow)",
-      "score": 88.1,
-      "league": "ul",
-      "token": "+wimpod"
-    },
-    {
-      "speciesId": "togekiss",
-      "speciesName": "Togekiss",
-      "score": 88.1,
-      "league": "ul",
-      "token": "+togepi"
-    },
-    {
-      "speciesId": "aegislash_shield",
-      "speciesName": "Aegislash (Blade)",
-      "score": 88,
-      "league": "gl",
-      "token": "+honedge"
-    },
-    {
-      "speciesId": "doublade",
-      "speciesName": "Doublade",
-      "score": 88,
-      "league": "gl",
-      "token": "+honedge"
-    },
-    {
       "speciesId": "dusclops",
       "speciesName": "Dusclops",
-      "score": 87.9,
+      "score": 88.5,
       "league": "gl",
       "token": "+duskull"
     },
     {
-      "speciesId": "marowak_shadow",
-      "speciesName": "Marowak (Shadow)",
-      "score": 87.9,
+      "speciesId": "primarina",
+      "speciesName": "Primarina",
+      "score": 88.5,
+      "league": "ul",
+      "token": "+popplio"
+    },
+    {
+      "speciesId": "dewgong",
+      "speciesName": "Dewgong",
+      "score": 88.4,
       "league": "gl",
-      "token": "+cubone"
+      "token": "+seel"
+    },
+    {
+      "speciesId": "doublade",
+      "speciesName": "Doublade",
+      "score": 88.4,
+      "league": "gl",
+      "token": "+honedge"
+    },
+    {
+      "speciesId": "toucannon_shadow",
+      "speciesName": "Toucannon (Shadow)",
+      "score": 88.4,
+      "league": "ul",
+      "token": "+pikipek"
+    },
+    {
+      "speciesId": "aegislash_shield",
+      "speciesName": "Aegislash (Blade)",
+      "score": 88.3,
+      "league": "gl",
+      "token": "+honedge"
+    },
+    {
+      "speciesId": "seaking",
+      "speciesName": "Seaking",
+      "score": 88.3,
+      "league": "ul",
+      "token": "+goldeen"
+    },
+    {
+      "speciesId": "aromatisse",
+      "speciesName": "Aromatisse",
+      "score": 88.2,
+      "league": "gl",
+      "token": "+spritzee"
+    },
+    {
+      "speciesId": "pachirisu",
+      "speciesName": "Pachirisu",
+      "score": 88.2,
+      "league": "gl",
+      "token": "pachirisu"
+    },
+    {
+      "speciesId": "shelgon_shadow",
+      "speciesName": "Shelgon (Shadow)",
+      "score": 88.2,
+      "league": "gl",
+      "token": "+bagon"
+    },
+    {
+      "speciesId": "weezing_galarian_shadow",
+      "speciesName": "Weezing (Galarian) (Shadow)",
+      "score": 88.2,
+      "league": "ul",
+      "token": "+koffing"
+    },
+    {
+      "speciesId": "dragonair",
+      "speciesName": "Dragonair",
+      "score": 88.1,
+      "league": "gl",
+      "token": "+dratini"
+    },
+    {
+      "speciesId": "ursaluna_shadow",
+      "speciesName": "Ursaluna (Shadow)",
+      "score": 88.1,
+      "league": "gl",
+      "token": "+teddiursa"
+    },
+    {
+      "speciesId": "oinkologne_female",
+      "speciesName": "Oinkologne (Female)",
+      "score": 88,
+      "league": "ul",
+      "token": "+lechonk"
+    },
+    {
+      "speciesId": "bellibolt",
+      "speciesName": "Bellibolt",
+      "score": 87.9,
+      "league": "ul",
+      "token": "+tadbulb"
     },
     {
       "speciesId": "milotic_shadow",
@@ -887,179 +1012,151 @@
       "token": "+feebas"
     },
     {
-      "speciesId": "seismitoad",
-      "speciesName": "Seismitoad",
+      "speciesId": "palossand",
+      "speciesName": "Palossand",
       "score": 87.9,
-      "league": "gl",
-      "token": "+tympole"
+      "league": "ul",
+      "token": "+sandygast"
     },
     {
-      "speciesId": "dragonair",
-      "speciesName": "Dragonair",
-      "score": 87.8,
-      "league": "gl",
-      "token": "+dratini"
-    },
-    {
-      "speciesId": "ursaluna_shadow",
-      "speciesName": "Ursaluna (Shadow)",
-      "score": 87.8,
-      "league": "gl",
-      "token": "+teddiursa"
-    },
-    {
-      "speciesId": "oranguru",
-      "speciesName": "Oranguru",
+      "speciesId": "flamigo",
+      "speciesName": "Flamigo",
       "score": 87.7,
-      "league": "ul",
-      "token": "oranguru"
+      "league": "gl",
+      "token": "flamigo"
     },
     {
-      "speciesId": "gyarados_shadow",
-      "speciesName": "Gyarados (Shadow)",
-      "score": 87.6,
-      "league": "ul",
-      "token": "+magikarp"
-    },
-    {
-      "speciesId": "miltank",
-      "speciesName": "Miltank",
-      "score": 87.5,
-      "league": "ul",
-      "token": "miltank"
+      "speciesId": "gligar_shadow",
+      "speciesName": "Gligar (Shadow)",
+      "score": 87.7,
+      "league": "gl",
+      "token": "+gligar"
     },
     {
       "speciesId": "grumpig",
       "speciesName": "Grumpig",
-      "score": 87.4,
+      "score": 87.7,
       "league": "gl",
       "token": "+spoink"
     },
     {
-      "speciesId": "muk_alolan_shadow",
-      "speciesName": "Muk (Alolan) (Shadow)",
-      "score": 87.4,
-      "league": "ul",
-      "token": "+grimer"
-    },
-    {
-      "speciesId": "golisopod",
-      "speciesName": "Golisopod",
-      "score": 87.3,
-      "league": "ul",
-      "token": "+wimpod"
-    },
-    {
-      "speciesId": "gourgeist_large",
-      "speciesName": "Gourgeist (Large)",
-      "score": 87.3,
-      "league": "gl",
-      "token": "+pumpkaboo"
-    },
-    {
-      "speciesId": "samurott",
-      "speciesName": "Samurott",
-      "score": 87.3,
-      "league": "ul",
-      "token": "+oshawott"
-    },
-    {
-      "speciesId": "shelgon_shadow",
-      "speciesName": "Shelgon (Shadow)",
-      "score": 87.3,
-      "league": "gl",
-      "token": "+bagon"
-    },
-    {
-      "speciesId": "stunfisk_galarian",
-      "speciesName": "Stunfisk (Galarian)",
-      "score": 87.3,
-      "league": "gl",
-      "token": "stunfisk"
-    },
-    {
-      "speciesId": "bombirdier",
-      "speciesName": "Bombirdier",
-      "score": 87.2,
-      "league": "ul",
-      "token": "bombirdier"
-    },
-    {
-      "speciesId": "gourgeist_super",
-      "speciesName": "Gourgeist (Super)",
-      "score": 87.2,
-      "league": "gl",
-      "token": "+pumpkaboo"
-    },
-    {
-      "speciesId": "aromatisse",
-      "speciesName": "Aromatisse",
-      "score": 87.1,
-      "league": "ul",
-      "token": "+spritzee"
-    },
-    {
-      "speciesId": "spidops",
-      "speciesName": "Spidops",
-      "score": 87.1,
-      "league": "gl",
-      "token": "+tarountula"
-    },
-    {
       "speciesId": "articuno",
       "speciesName": "Articuno",
-      "score": 87,
+      "score": 87.6,
       "league": "ul",
       "token": "articuno"
     },
     {
-      "speciesId": "gourgeist_average",
-      "speciesName": "Gourgeist (Average)",
-      "score": 87,
-      "league": "gl",
-      "token": "+pumpkaboo"
+      "speciesId": "samurott",
+      "speciesName": "Samurott",
+      "score": 87.6,
+      "league": "ul",
+      "token": "+oshawott"
     },
     {
-      "speciesId": "gyarados",
-      "speciesName": "Gyarados",
-      "score": 87,
+      "speciesId": "togekiss",
+      "speciesName": "Togekiss",
+      "score": 87.4,
       "league": "ul",
-      "token": "+magikarp"
+      "token": "+togepi"
+    },
+    {
+      "speciesId": "bombirdier",
+      "speciesName": "Bombirdier",
+      "score": 87.3,
+      "league": "ul",
+      "token": "bombirdier"
     },
     {
       "speciesId": "milotic",
       "speciesName": "Milotic",
-      "score": 87,
+      "score": 87.3,
       "league": "ul",
       "token": "+feebas"
     },
     {
-      "speciesId": "drapion_shadow",
-      "speciesName": "Drapion (Shadow)",
-      "score": 86.9,
-      "league": "gl",
-      "token": "+skorupi"
+      "speciesId": "coalossal",
+      "speciesName": "Coalossal",
+      "score": 87.2,
+      "league": "ul",
+      "token": "+rolycoly"
     },
     {
-      "speciesId": "oinkologne_female",
-      "speciesName": "Oinkologne (Female)",
+      "speciesId": "golisopod_shadow",
+      "speciesName": "Golisopod (Shadow)",
+      "score": 87.2,
+      "league": "ul",
+      "token": "+wimpod"
+    },
+    {
+      "speciesId": "crustle",
+      "speciesName": "Crustle",
+      "score": 87.1,
+      "league": "ul",
+      "token": "+dwebble"
+    },
+    {
+      "speciesId": "cofagrigus_shadow",
+      "speciesName": "Cofagrigus (Shadow)",
+      "score": 87,
+      "league": "ul",
+      "token": "+yamask"
+    },
+    {
+      "speciesId": "politoed_shadow",
+      "speciesName": "Politoed (Shadow)",
+      "score": 87,
+      "league": "ul",
+      "token": "+poliwag"
+    },
+    {
+      "speciesId": "golisopod",
+      "speciesName": "Golisopod",
       "score": 86.9,
       "league": "ul",
-      "token": "+lechonk"
+      "token": "+wimpod"
     },
     {
-      "speciesId": "gourgeist_small",
-      "speciesName": "Gourgeist (Small)",
+      "speciesId": "gyarados",
+      "speciesName": "Gyarados",
+      "score": 86.9,
+      "league": "ul",
+      "token": "+magikarp"
+    },
+    {
+      "speciesId": "piloswine_shadow",
+      "speciesName": "Piloswine (Shadow)",
+      "score": 86.9,
+      "league": "ul",
+      "token": "+swinub"
+    },
+    {
+      "speciesId": "gyarados_shadow",
+      "speciesName": "Gyarados (Shadow)",
       "score": 86.8,
-      "league": "gl",
-      "token": "+pumpkaboo"
+      "league": "ul",
+      "token": "+magikarp"
     },
     {
-      "speciesId": "jumpluff_shadow",
-      "speciesName": "Jumpluff (Shadow)",
+      "speciesId": "kommo_o",
+      "speciesName": "Kommo-o",
+      "score": 86.8,
+      "league": "ul",
+      "token": "+jangmo-o"
+    },
+    {
+      "speciesId": "starmie_shadow",
+      "speciesName": "Starmie (Shadow)",
+      "score": 86.7,
+      "league": "ul",
+      "token": "+staryu"
+    },
+    {
+      "speciesId": "articuno_shadow",
+      "speciesName": "Articuno (Shadow)",
       "score": 86.6,
-      "league": "gl",
-      "token": "+hoppip"
+      "league": "ul",
+      "token": "articuno"
     },
     {
       "speciesId": "cofagrigus",
@@ -1067,111 +1164,6 @@
       "score": 86.5,
       "league": "ul",
       "token": "+yamask"
-    },
-    {
-      "speciesId": "tentacruel",
-      "speciesName": "Tentacruel",
-      "score": 86.4,
-      "league": "ul",
-      "token": "+tentacool"
-    },
-    {
-      "speciesId": "zapdos",
-      "speciesName": "Zapdos",
-      "score": 86.4,
-      "league": "ul",
-      "token": "zapdos"
-    },
-    {
-      "speciesId": "crustle",
-      "speciesName": "Crustle",
-      "score": 86.1,
-      "league": "ul",
-      "token": "+dwebble"
-    },
-    {
-      "speciesId": "kommo_o",
-      "speciesName": "Kommo-o",
-      "score": 86.1,
-      "league": "ul",
-      "token": "+jangmo-o"
-    },
-    {
-      "speciesId": "orthworm",
-      "speciesName": "Orthworm",
-      "score": 86.1,
-      "league": "ul",
-      "token": "orthworm"
-    },
-    {
-      "speciesId": "piloswine_shadow",
-      "speciesName": "Piloswine (Shadow)",
-      "score": 86.1,
-      "league": "ul",
-      "token": "+swinub"
-    },
-    {
-      "speciesId": "blastoise_shadow",
-      "speciesName": "Blastoise (Shadow)",
-      "score": 86,
-      "league": "ul",
-      "token": "+squirtle"
-    },
-    {
-      "speciesId": "kyurem",
-      "speciesName": "Kyurem",
-      "score": 86,
-      "league": "ul",
-      "token": "kyurem"
-    },
-    {
-      "speciesId": "politoed_shadow",
-      "speciesName": "Politoed (Shadow)",
-      "score": 86,
-      "league": "ul",
-      "token": "+poliwag"
-    },
-    {
-      "speciesId": "tentacruel_shadow",
-      "speciesName": "Tentacruel (Shadow)",
-      "score": 86,
-      "league": "ul",
-      "token": "+tentacool"
-    },
-    {
-      "speciesId": "drapion",
-      "speciesName": "Drapion",
-      "score": 85.9,
-      "league": "ul",
-      "token": "+skorupi"
-    },
-    {
-      "speciesId": "charizard",
-      "speciesName": "Charizard",
-      "score": 85.8,
-      "league": "ul",
-      "token": "+charmander"
-    },
-    {
-      "speciesId": "kingambit",
-      "speciesName": "Kingambit",
-      "score": 85.8,
-      "league": "ul",
-      "token": "+pawniard"
-    },
-    {
-      "speciesId": "raikou_shadow",
-      "speciesName": "Raikou (Shadow)",
-      "score": 85.8,
-      "league": "ul",
-      "token": "raikou"
-    },
-    {
-      "speciesId": "sylveon",
-      "speciesName": "Sylveon",
-      "score": 85.8,
-      "league": "ul",
-      "token": "sylveon"
     }
   ],
   "notes": [
